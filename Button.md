@@ -1,3 +1,5 @@
+![](https://i.imgur.com/sW0d0TP.png)
+
 ## Properties
 ### icon
 ***type: object***
