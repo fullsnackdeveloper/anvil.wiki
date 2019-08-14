@@ -2,12 +2,12 @@
 
 ## Properties
 ### title
-*type: string*
+**type: string**
 
 The title will appear at the top of the card
 
 ### avatar
-*type: react component (Avatar)*
+***type: react component (Avatar)***
 
 The avatar will appear at the top of the card content. 
 If the card has an image it will overlap by 50%. 
