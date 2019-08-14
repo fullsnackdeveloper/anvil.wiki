@@ -3,6 +3,7 @@
 ## Properties
 ### title
 type: string
+
 The title will appear at the top of the card
 
 ### avatar
