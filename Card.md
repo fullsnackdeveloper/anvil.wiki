@@ -6,6 +6,8 @@
 
 The title will appear at the top of the card
 
+---------------------------
+
 ### avatar
 ***type: react component (Avatar)***
 
