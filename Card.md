@@ -1,5 +1,3 @@
-# Card
-
 ![](https://imgur.com/vAouejn)
 
 ---------------------------
