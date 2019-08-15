@@ -4,7 +4,7 @@
 ### icon
 ***type: object***
 
-*default: 'left'*
+*default: undefined*
 
 ```
 {
